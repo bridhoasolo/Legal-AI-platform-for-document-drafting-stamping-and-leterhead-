@@ -1,0 +1,279 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --background: #f7f7f5;
+  --surface: #ffffff;
+  --border: #e6e6e1;
+  --text: #181816;
+  --muted: #777770;
+  --accent: #20201d;
+  --soft: #eeeeea;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.home {
+  min-height: 100vh;
+  display: flex;
+}
+
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+  padding: 28px 18px;
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  padding: 0 12px 34px;
+}
+
+.sidebar nav {
+  display: grid;
+  gap: 5px;
+}
+
+.sidebar a {
+  color: var(--muted);
+  text-decoration: none;
+  padding: 11px 12px;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: var(--soft);
+  color: var(--text);
+}
+
+.sidebarBottom {
+  margin-top: auto;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.topbar {
+  height: 72px;
+  padding: 0 42px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.72);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--soft);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.hero {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 92px 32px 70px;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--muted);
+}
+
+.hero h1 {
+  margin: 12px 0 10px;
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+
+.subtitle {
+  margin: 0 auto 34px;
+  max-width: 620px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.composer {
+  overflow: hidden;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.05);
+}
+
+.composer textarea {
+  display: block;
+  width: 100%;
+  min-height: 130px;
+  padding: 20px;
+  resize: vertical;
+  border: 0;
+  outline: 0;
+  color: var(--text);
+}
+
+.composer textarea::placeholder {
+  color: #aaa9a2;
+}
+
+.composerActions {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.composerActions button,
+.quickActions button,
+.sectionHeader button {
+  border: 0;
+  border-radius: 8px;
+  background: var(--soft);
+  color: var(--text);
+  padding: 9px 13px;
+  font-size: 13px;
+}
+
+.composerActions .primary {
+  margin-left: auto;
+  background: var(--accent);
+  color: white;
+}
+
+.quickActions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.recent {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 32px 60px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionHeader h2 {
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+
+.sectionHeader button {
+  background: transparent;
+  color: var(--muted);
+}
+
+.matterGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.matterCard {
+  min-height: 130px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  display: flex;
+  justify-content: space-between;
+}
+
+.matterCard h3 {
+  margin: 12px 0 6px;
+  font-size: 16px;
+}
+
+.matterCard p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.status {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.arrow {
+  color: var(--muted);
+}
+
+@media (max-width: 800px) {
+  .sidebar {
+    width: 76px;
+    padding: 20px 10px;
+  }
+
+  .brand {
+    font-size: 0;
+  }
+
+  .brand::after {
+    content: "L";
+    font-size: 20px;
+  }
+
+  .sidebar a {
+    font-size: 0;
+    text-align: center;
+  }
+
+  .sidebar a::first-letter {
+    font-size: 18px;
+  }
+
+  .topbar {
+    padding: 0 20px;
+  }
+
+  .matterGrid {
+    grid-template-columns: 1fr;
+  }
+}

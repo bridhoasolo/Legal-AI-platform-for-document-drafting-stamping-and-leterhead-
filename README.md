@@ -33,3 +33,8 @@ AI, OCR, transcription and legal RAG will be added in later vertical slices.
 
 Never commit `.env` files, API keys, credentials, signing keys, certificates or client material.
 
+<<<<<<< HEAD
+=======
+lets ud not keeo the fie not edited
+
+>>>>>>> 21108b3 (my new setup)

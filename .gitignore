@@ -11,7 +11,7 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
-# Node
+# Node.js / Next.js
 node_modules/
 .next/
 out/
@@ -33,4 +33,4 @@ Thumbs.db
 
 # Local data
 storage/
-uploads/
+uploads
